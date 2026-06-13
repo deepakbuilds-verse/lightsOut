@@ -5,7 +5,7 @@ import nodemailer from "nodemailer";
 import otpGenerator from "otp-generator";
 // import hideEmailPhone from "partially-hide-email-phone";
 import pg from "pg";
-import bcrypt from "bcrypt.js";
+import bcrypt from "bcryptjs";
 import multer from "multer";
 import session from "express-session";
 import cookieParser from "cookie-parser";
